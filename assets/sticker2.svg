@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <g>
+    <ellipse cx="32" cy="48" rx="20" ry="8" fill="#b5ead7"/>
+    <circle cx="32" cy="28" r="18" fill="#ffdac1"/>
+    <ellipse cx="32" cy="28" rx="12" ry="8" fill="#fff"/>
+    <ellipse cx="24" cy="26" rx="2" ry="3" fill="#333"/>
+    <ellipse cx="40" cy="26" rx="2" ry="3" fill="#333"/>
+    <ellipse cx="32" cy="34" rx="5" ry="2" fill="#fff"/>
+    <ellipse cx="32" cy="36" rx="3" ry="1" fill="#ffdac1"/>
+    <ellipse cx="32" cy="38" rx="7" ry="2" fill="#b5ead7"/>
+    <ellipse cx="32" cy="40" rx="4" ry="1" fill="#ffdac1"/>
+    <ellipse cx="32" cy="42" rx="2" ry="0.5" fill="#b5ead7"/>
+    <ellipse cx="32" cy="44" rx="6" ry="1.5" fill="#fff"/>
+    <ellipse cx="32" cy="46" rx="3" ry="0.7" fill="#ffdac1"/>
+    <ellipse cx="32" cy="48" rx="8" ry="2" fill="#b5ead7"/>
+    <ellipse cx="32" cy="50" rx="5" ry="1" fill="#fff"/>
+    <ellipse cx="32" cy="52" rx="3" ry="0.5" fill="#ffdac1"/>
+    <ellipse cx="32" cy="54" rx="7" ry="1.5" fill="#b5ead7"/>
+    <ellipse cx="32" cy="56" rx="4" ry="0.7" fill="#fff"/>
+    <ellipse cx="32" cy="58" rx="2" ry="0.3" fill="#ffdac1"/>
+    <ellipse cx="32" cy="60" rx="6" ry="1.2" fill="#b5ead7"/>
+    <ellipse cx="32" cy="62" rx="3" ry="0.5" fill="#fff"/>
+  </g>
+</svg>

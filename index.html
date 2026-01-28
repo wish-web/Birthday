@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+        <div id="envelope-overlay" class="envelope-overlay">
+            <div class="envelope-container">
+                <div class="floating-heart">💖</div>
+                <img src="assets/envelope.svg" alt="Envelope" class="envelope-img" id="envelopeImg">
+                <div class="open-text">Click to open your birthday surprise!</div>
+                <div class="welcome-message">To my best friend, a magical day awaits you! 🎈</div>
+                <img src="assets/confetti-burst.svg" class="confetti-burst" id="confettiBurst" alt="Confetti Burst" style="display:none;">
+            </div>
+        </div>
+    <header class="birthday-header">
+        <div class="banner-flags"></div>
+        <div class="header-content">
+            <span class="logo">🎉 Birthday Bash</span>
+            <nav class="animated-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#music">Music Playlist</a></li>
+                    <li><a href="#game">Game</a></li>
+                    <li><a href="#special-message">Special Message</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section id="home" class="fade-in home-hero">
+        <div class="hero-bg">
+            <img src="assets/giftbox1.svg" class="giftbox left" alt="Gift Box">
+            <img src="assets/giftbox2.svg" class="giftbox right" alt="Gift Box">
+            <img src="assets/confetti.svg" class="confetti-img" alt="Confetti">
+            <img src="assets/sticker-cute1.svg" class="cute-sticker main-mobile-sticker" alt="Cute Sticker">
+            <img src="assets/cake.svg" class="cake-sticker-mobile" alt="Cake Sticker">
+            <div class="soft-bg-shape shape1"></div>
+            <div class="soft-bg-shape shape2"></div>
+        </div>
+        <div class="cake-center">
+            <img src="assets/cake.svg" class="cake-img" alt="Birthday Cake">
+            <div class="candles">
+                <div class="candle"></div>
+                <div class="candle"></div>
+                
+                <div class="candle"></div>
+                <div class="candle"></div>
+            </div>
+        </div>
+        <h1 class="hero-title rainbow-text no-anim">Happy Birthday Bestie!<span class="confetti no-anim">✨</span></h1>
+        <p class="hero-subtitle no-anim">Let's celebrate this special day together!</p>
+        <button class="celebrate-btn">Start the Celebration!</button>
+    </section>
+    <section id="gallery" class="fade-in section-transition">
+        <h2 class="rainbow-text">Memory Gallery <span>📸</span></h2>
+        <div class="gallery-controls">
+            <button id="gridViewBtn" class="gallery-btn active">Grid View</button>
+            <button id="slideshowBtn" class="gallery-btn">Slideshow</button>
+        </div>
+        <div id="galleryGrid" class="gallery-grid">
+            <div class="gallery-img-wrapper"><img src="assets/img1.jpg" alt="Memory 1" class="gallery-img pop" data-quote="The best memories are made together."></div>
+            <div class="gallery-img-wrapper"><img src="assets/img2.jpg" alt="Memory 2" class="gallery-img pop" data-quote="Laughter is timeless, memories are forever."></div>
+            <div class="gallery-img-wrapper"><img src="assets/img3.jpg" alt="Memory 3" class="gallery-img pop" data-quote="Every moment with you is a treasure."></div>
+            <div class="gallery-img-wrapper"><img src="assets/img4.jpg" alt="Memory 4" class="gallery-img pop" data-quote="Friends make the world beautiful."></div>
+            <div class="gallery-img-wrapper"><img src="assets/img5.jpg" alt="Memory 5" class="gallery-img pop" data-quote="Smiles are the best souvenirs."></div>
+            <div class="gallery-img-wrapper"><img src="assets/img6.jpg" alt="Memory 6" class="gallery-img pop" data-quote="Here's to more adventures together!"></div>
+        </div>
+        <div id="gallerySlideshow" class="gallery-slideshow" style="display:none;">
+            <button class="slide-nav" id="prevSlide">&#8592;</button>
+            <div class="slideshow-img-wrapper">
+                <img id="slideshowImg" src="assets/img1.jpg" alt="Slideshow Memory" class="gallery-img pop">
+            </div>
+            <button class="slide-nav" id="nextSlide">&#8594;</button>
+        </div>
+    </section>
+    <section id="music" class="fade-in section-transition">
+        <h2 class="playlist-title"><span class="music-note">&#9835;</span> Birthday Playlist</h2>
+        <div class="playlist-card">
+            <div class="playlist-main">
+                <div class="vinyl-icon">
+                    <div class="vinyl-center"></div>
+                </div>
+                <div class="song-info">
+                    <div id="currentSongTitle" class="song-title">Happy Birthday Song</div>
+                    <div id="currentSongArtist" class="song-artist">Birthday Collection</div>
+                    <audio id="audioPlayer" src="assets/song1.mp3"></audio>
+                    <div class="audio-controls">
+                        <button id="prevTrack" class="audio-btn">&#9198;</button>
+                        <button id="playPause" class="audio-btn">&#9654;</button>
+                        <button id="nextTrack" class="audio-btn">&#9197;</button>
+                    </div>
+                    <div class="audio-progress">
+                        <input type="range" id="progressBar" value="0" min="0" max="100">
+                        <span id="currentTime">0:00</span> / <span id="duration">0:00</span>
+                    </div>
+                </div>
+            </div>
+            <div class="playlist-list">
+                <div class="playlist-list-title">Playlist</div>
+                <ul id="playlistTracks">
+                    <li class="track active" data-src="assets/song1.mp3" data-title="Happy Birthday Song" data-artist="Birthday Collection" data-duration="2:10">
+                        <span>1. Happy Birthday Song</span>
+                        <span>2:10</span>
+                    </li>
+                    <li class="track" data-src="assets/song2.mp3" data-title="Celebration Time" data-artist="Party Anthem" data-duration="2:45">
+                        <span>2. Celebration Time</span>
+                        <span>2:45</span>
+                    </li>
+                    <li class="track" data-src="assets/song3.mp3" data-title="Party Anthem" data-artist="DJ Fun" data-duration="2:55">
+                        <span>3. Party Anthem</span>
+                        <span>2:55</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section id="game" class="fade-in section-transition">
+        <h2 class="puzzle-title"><span class="puzzle-emoji">🧩</span> Birthday Puzzle Challenge</h2>
+        <div class="puzzle-controls">
+            <label for="difficulty">Difficulty:</label>
+            <select id="difficulty">
+                <option value="3">Easy (3x3)</option>
+                <option value="4">Medium (4x4)</option>
+                <option value="5">Hard (5x5)</option>
+            </select>
+            <span class="puzzle-info">Time: <span id="puzzleTime">0:00</span></span>
+            <span class="puzzle-info">Moves: <span id="puzzleMoves">0</span></span>
+            <button id="newPuzzle" class="puzzle-btn">New Game</button>
+            <button id="showSolution" class="puzzle-btn">Show Solution</button>
+        </div>
+        <div class="puzzle-main">
+            <div class="puzzle-board-container">
+                <div id="puzzleBoard" class="puzzle-board"></div>
+            </div>
+            <div class="puzzle-preview">
+                <div class="preview-title">Solution Preview</div>
+                <img src="assets/puzzle-bear.svg" alt="Solution Preview" class="preview-img">
+            </div>
+        </div>
+    </section>
+
+    <section id="special-message" class="fade-in section-transition special-message-section">
+        <h2 class="rainbow-text">A Special Message <span>💌</span></h2>
+        <div class="special-message-card">
+            <div class="special-message-content">
+                <p>Dear Bestie,</p>
+                <p class="main-message-text">On your special day, I just want to remind you how much you mean to me. Thank you for all the laughter, support, and unforgettable memories. May your year ahead be filled with joy, love, and endless adventures. You deserve all the happiness in the world! 🎂✨</p>
+                <p class="special-signature main-signature">With all my love,<br>Your Best Friend 💖</p>
+            </div>
+        </div>
+    </section>
+    <footer class="fade-in">
+        <p>Made with <span class="heart">❤️</span> for my best friend</p>
+    </footer>
+    <script src="assets/script.js"></script>
+</body>
+</html>
